@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>News Aggregator</title>
+</head>
+<body>
+<h1>News Aggregator</h1>
+
+<label>Category:</label>
+<select id="categorySelect" onchange="changeCategory()">
+  <option value="general">General</option>
+  <option value="technology">Technology</option>
+  <option value="sports">Sports</option>
+  <option value="business">Business</option>
+  <option value="entertainment">Entertainment</option>
+</select>
+
+<div id="news"></div>
+<div id="spinner" class="spinner"></div>
+
+<script src="api4.js"></script>
+</body>
+</html>
